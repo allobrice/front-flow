@@ -65,7 +65,7 @@ La PR existe : pas de Gate 2 (elle ne couvre que la création). Après l'étape 
    `gh pr view <state.branch> --json url -q .url`, sans en créer d'autre.
 3. `node "${CLAUDE_PLUGIN_ROOT}/scripts/ff.mjs" state set <KEY> 'pr_url=<url>' 'phase=review'`.
 4. `config.jiraTransitions` vrai (transition annoncée dans l'aperçu, acceptée avec « Créer la
-   PR ») : Atlassian MCP, `getTransitionsForJiraIssue` puis `transitionJiraIssue` vers « En
+   PR ») : Atlassian MCP, `executeRead` de `listJiraIssueTransitions` puis `transitionJiraIssue` vers « En
    relecture » ; transition introuvable : le dire, sans bloquer.
 
 Compte rendu : URL de la PR, commits poussés, fichiers laissés hors commit.

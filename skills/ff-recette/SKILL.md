@@ -64,7 +64,7 @@ sans P0–P2, aller à la Gate 3.
 
 ## 5. Gate 3
 
-`config.jiraTransitions` vrai : `getTransitionsForJiraIssue` (Atlassian MCP) avant la gate, pour
+`config.jiraTransitions` vrai : `executeRead` de `listJiraIssueTransitions` (Atlassian MCP) avant la gate, pour
 nommer la transition qui suit la recette (plusieurs candidats : les citer et demander). Montrer
 le dernier rapport, puis la Gate 3, texte et options exacts de `gates.md` (description
 d'« Accepté » suffixée « Transition Jira → <nom> » le cas échéant) :
