@@ -17,7 +17,8 @@ Lire l'état : `node "${CLAUDE_PLUGIN_ROOT}/scripts/ff.mjs" state get <KEY>`. Do
 
 ## 1. Jira
 
-Atlassian MCP (`getJiraIssue`, `getJiraIssueRemoteIssueLinks`) : résumé, description, critères
+Atlassian MCP : `getJiraIssue` en `view: "evidence"` (liens entre tickets compris) et
+`executeRead` de `listJiraIssueRemoteIssueLinks` (liens web) : résumé, description, critères
 d'acceptation, `fixVersions`, liens. Relever le ticket BACK lié (`BACK-…`) et le lien Notion.
 
 ## 2. Notion
