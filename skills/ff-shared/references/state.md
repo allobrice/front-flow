@@ -12,7 +12,7 @@ jamais dans le working tree :
 - Dossier annexe : le même chemin sans `.json`, soit `<git-common-dir>/front-flow/<KEY>/` :
   - `brief.md` : synthèse du contexte (Jira, Notion, Figma, CT) et critères d'acceptation ;
   - `plan.md` : plan validé à la Gate 1 ;
-  - `ct-bundle.json` : dernier paquet `thot-read` pris en compte (voir `ct-read.md`) ;
+  - `ct-bundle.json` : dernier paquet `av-ct-read` pris en compte (voir `ct-read.md`) ;
   - `recette-<n>.md` : rapport P0–P3 de la passe de recette n° n (1, 2…).
 
 Créer le dossier annexe au besoin (`mkdir -p`). Ne jamais écrire ces fichiers dans le dépôt.
@@ -32,7 +32,7 @@ Créer le dossier annexe au besoin (`mkdir -p`). Ne jamais écrire ces fichiers 
 | `recette_account` | compte de recette (identifiant, sans mot de passe) |
 | `recette_report` | chemin absolu du rapport `recette-<n>.md` à corriger, posé par la Gate 3 « À reprendre » ; remis à `null` quand `implement` passe en `pr` |
 | `back_ticket` | ticket BACK porteur de la CT (`BACK-456`), `null` sinon |
-| `ct` | `{ source, verdict, fingerprint }` : `source` ∈ `thot`, `notion`, `aucune` ; `verdict` et `fingerprint` décrits dans `ct-read.md` |
+| `ct` | `{ source, verdict, fingerprint }` : `source` ∈ `av-ct` (`thot` dans un état antérieur à 0.4.0, même sens), `notion`, `aucune` ; `verdict` et `fingerprint` décrits dans `ct-read.md` |
 | `notion_url` / `figma_url` | page FEATURE Notion / maquette Figma |
 | `jira_url` | URL du ticket Jira, posée par l'orchestrateur (`jiraUrl` de `resolve-target`, sinon `https://<site>/browse/<KEY>` d'après `getJiraIssue`) ; lien Jira du corps de PR |
 | `updated_at` | horodatage ISO ; posé par le script à chaque écriture |
@@ -67,6 +67,6 @@ donne le même fichier depuis n'importe quel worktree.
   s'arrêter, sans recréer ni modifier l'état.
 - `worktree` nul : la branche courante doit être `branch` ; l'orchestrateur y bascule si l'arbre
   est propre, sinon il s'arrête.
-- `ct.source` = `thot` et `phase` après `context` : l'orchestrateur relit la CT une fois par
+- `ct.source` = `av-ct` (ou `thot`) et `phase` après `context` : l'orchestrateur relit la CT une fois par
   reprise, avant de router (procédure « Reprise » de `ct-read.md`).
 - Fichier d'état illisible (exit 1) : citer le chemin et s'arrêter ; ne jamais le réécrire.

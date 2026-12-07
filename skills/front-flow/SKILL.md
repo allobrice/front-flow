@@ -39,7 +39,7 @@ features en cours, la proposition de setup, et le tour de démarrage unique (ét
 
 Puis `node "${CLAUDE_PLUGIN_ROOT}/scripts/ff.mjs" state get <KEY>` :
 - exit 0 → **reprise** : si `phase` vaut `done` ou `abandoned`, le dire et s'arrêter ; sinon
-  étape 2, puis relecture de la CT si `ct.source` vaut `thot` et `phase` n'est plus `context`
+  étape 2, puis relecture de la CT si `ct.source` vaut `av-ct` (ou `thot`, ancien nom) et `phase` n'est plus `context`
   (procédure « Reprise » de `${CLAUDE_PLUGIN_ROOT}/skills/ff-shared/references/ct-read.md`, une
   fois, après la mise en place de l'étape 4 et avant le premier routage), puis étape 4 ;
 - exit 2 → **nouvelle feature** (avec argument seulement) : étapes 2, 3 puis 4 ;

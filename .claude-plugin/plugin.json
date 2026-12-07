@@ -1,12 +1,12 @@
 {
   "name": "front-flow",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Déroule une feature front AlloVoisins de bout en bout : contexte et CT, plan, implémentation, PR, review, recette.",
   "author": {
     "name": "Brice Le Gallo-Tastet"
   },
   "dependencies": [
     "frontend-toolkit@frontend-toolkit-marketplace",
-    "thot@allovoisins-cc-tools"
+    "av-ct-reader@allovoisins-cc-tools"
   ]
 }
