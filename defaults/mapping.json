@@ -14,7 +14,7 @@
     { "id": "runtime-bug-reporter", "kind": "skill", "fallback": null }
   ],
   "context": [
-    { "id": "thot:thot-read", "kind": "skill", "fallback": null },
+    { "id": "av-ct-reader:av-ct-read", "kind": "skill", "fallback": null },
     { "id": "web-front:figma-analyzer", "kind": "agent", "fallback": null },
     { "id": "web-front:type-generator", "kind": "agent", "fallback": null }
   ]

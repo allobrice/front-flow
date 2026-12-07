@@ -16,7 +16,8 @@ Le plugin n'embarque aucun agent ni skill perso : il appelle ceux de la session 
     https://github.com/allobrice/frontend-toolkit-plugin) : agent `vue-developer`, skills
     `writing-clean-code`, `developing-typescript`, `developing-scss`, `reviewing-code`,
     `auditing-accessibility`, `auditing-performance` ;
-  - `thot` (marketplace `allovoisins-cc-tools`) : lecture de la CT via `thot:thot-read`.
+  - `av-ct-reader` (marketplace `allovoisins-cc-tools`, ex-`thot`) : lecture de la CT via
+    `av-ct-reader:av-ct-read`.
 - Plugin `web-front` facultatif : `figma-analyzer`, `type-generator`, et replis quand un élément
   de `frontend-toolkit` manque. Skill perso `runtime-bug-reporter` facultative (recette).
 - L'inventaire (`/front-flow:setup`) signale les éléments absents ou inutilisables
@@ -66,7 +67,7 @@ donne un ticket ».
 
 | Phase | Ce qui se passe | Gate |
 |---|---|---|
-| `context` | Jira, Notion, Figma, CT (`thot-read`) → `brief.md` | |
+| `context` | Jira, Notion, Figma, CT (`av-ct-read`) → `brief.md` | |
 | `plan` | Mode plan, plan fichier par fichier | **Gate 1** : validation du plan |
 | `implement` | Agent `frontend-toolkit:vue-developer` (+ skills du mapping), puis `verify` jusqu'au vert | |
 | `pr` | Commits logiques, aperçu titre/corps/commits | **Gate 2** : création de la PR |
